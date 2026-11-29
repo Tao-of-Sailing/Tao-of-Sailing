@@ -1,0 +1,74 @@
+<p align="right">
+  <a href="./README.md">English</a> · <strong>简体中文</strong>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banners/banner-profile-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banners/banner-profile-light.png" />
+    <img alt="航道 Tao.S · 顺风轻舵，自然而为。" src="./assets/banners/banner-profile-light.png" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Tao-of-Sailing/rea-video-free"><img src="https://img.shields.io/badge/Skill-rea--video--free-5C95A8?style=flat-square&labelColor=1D2F38" alt="rea-video-free" /></a>
+  <a href="https://github.com/Tao-of-Sailing/standalone-doc-skill"><img src="https://img.shields.io/badge/Skill-standalone--doc--skill-5C95A8?style=flat-square&labelColor=1D2F38" alt="standalone-doc-skill" /></a>
+  <a href="https://github.com/Tao-of-Sailing/Tao-of-Sailing/discussions"><img src="https://img.shields.io/badge/%E8%88%AA%E9%81%93%20Tao.S-Discussions-C88A3B?style=flat-square&labelColor=1D2F38" alt="Discussions" /></a>
+</p>
+
+> **顺风轻舵，自然而为。** · *Light on the helm, moving with the wind.*
+
+---
+
+## 关于
+
+我是一名高校教师、科研工作者、哲学爱好者与开源实践者。**航道 Tao.S**（`Tao-of-Sailing`）是我发起的个人开源工作坊，也是一个按轻节奏自然生长的一人组织（One Person Organization，OPO）。
+
+这里的实践沿**双轨并行**展开：
+
+- **开源工具线（GitHub）：** 专注本地可控的 Agent Skills、可数值校验的科学可视化流程与独立文档质量评审方法。每个仓库均明确区分已端到端实测的范围与尚未验证的边界。
+- **思想随笔线（持续沉淀）：** 记录关于自然哲学、科研求真、人机协作分寸与轻节奏实践的思考。独立个人网站正在筹备中，正式上线后再在此挂载入口。
+
+---
+
+## 开源项目
+
+| 项目 | 核心能力与定位 | 实测边界与诚实说明 | 许可 |
+| --- | --- | --- | --- |
+| [**`rea-video-free`**](https://github.com/Tao-of-Sailing/rea-video-free) | 纯本地 Agent Skill（`SKILL.md`），整合 `rea-video`、`ManimCE[typst]` + `mpmath` 数值断言与 `Hypit` 多轨装配，在零付费视频生成 API 条件下完成授权参考片段复刻与原创数学/信号科普视频制作。 | 已在 Apple Silicon macOS 完成端到端实测（含 NASA SVS 20367 公有领域复刻与原创傅里叶本轮科普案例）；已提供 Linux 与 Windows 跨平台脚本但尚未实机验证；外部依赖程序与配音音频需用户在本地准备。 | MIT |
+| [**`standalone-doc-skill`**](https://github.com/Tao-of-Sailing/standalone-doc-skill) | 纯 Markdown、零运行依赖的 Agent Skill（`v0.5.0`），把多轮 AI 对话草稿修订为脱离聊天也能读懂、执行的独立文档；内置第 0 步硬停止门禁、四条保真红线、孤儿符号双向核查与上下文隔离盲审流程。 | 维护者已在 Antigravity、Codex、Skills CLI（`npx skills` v1.9.1）与 ChatGPT Web（已实测 8,000 字符指令上限）完成自测；对 Claude Code、Cursor、Gemini CLI、OpenCode 遵循开放规范兼容（欢迎社区实测反馈）；不支持子代理隔离的宿主将诚实输出最小盲审包。 | MIT |
+
+---
+
+## 交流与共建
+
+所有对外交流统一收束在 GitHub 公开空间中：
+
+- **思想探讨、实践交流与开放建议：** 欢迎在本仓库开启 **[GitHub Discussions](https://github.com/Tao-of-Sailing/Tao-of-Sailing/discussions)**。
+- **问题反馈、跨宿主实测记录与 Skill 改进：** 欢迎直接在对应项目提交 Issue——[**`rea-video-free/issues`**](https://github.com/Tao-of-Sailing/rea-video-free/issues) 或 [**`standalone-doc-skill/issues`**](https://github.com/Tao-of-Sailing/standalone-doc-skill/issues)。
+
+---
+
+<table width="100%">
+  <tr>
+    <td align="left" valign="middle">
+      <a href="https://github.com/Tao-of-Sailing">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/logo/logo-icon-inverse.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/logo/logo-icon.svg" />
+          <img alt="航道 Tao.S" src="./assets/logo/logo-icon.svg" width="26" align="absmiddle" />
+        </picture>
+      </a>
+      &nbsp;<strong>航道 Tao.S</strong> · 顺风轻舵，自然而为。 · <em>Light on the helm, moving with the wind.</em>
+    </td>
+    <td align="right" valign="middle" width="210">
+      <a href="https://github.com/Tao-of-Sailing">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/signature/signature-inverse.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/signature/signature-primary.svg" />
+          <img alt="Tao.S 航道签名" src="./assets/signature/signature-primary.svg" width="184" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>

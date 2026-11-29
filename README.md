@@ -1,0 +1,74 @@
+<p align="right">
+  <strong>English</strong> · <a href="./README.zh-CN.md">简体中文</a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/banners/banner-profile-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/banners/banner-profile-light.png" />
+    <img alt="航道 Tao.S · Light on the helm, moving with the wind." src="./assets/banners/banner-profile-light.png" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Tao-of-Sailing/rea-video-free"><img src="https://img.shields.io/badge/Skill-rea--video--free-5C95A8?style=flat-square&labelColor=1D2F38" alt="rea-video-free" /></a>
+  <a href="https://github.com/Tao-of-Sailing/standalone-doc-skill"><img src="https://img.shields.io/badge/Skill-standalone--doc--skill-5C95A8?style=flat-square&labelColor=1D2F38" alt="standalone-doc-skill" /></a>
+  <a href="https://github.com/Tao-of-Sailing/Tao-of-Sailing/discussions"><img src="https://img.shields.io/badge/%E8%88%AA%E9%81%93%20Tao.S-Discussions-C88A3B?style=flat-square&labelColor=1D2F38" alt="Discussions" /></a>
+</p>
+
+> **顺风轻舵，自然而为。** · *Light on the helm, moving with the wind.*
+
+---
+
+## About
+
+I am a university teacher, researcher, philosophy reader, and open-source practitioner. **航道 Tao.S** (`Tao-of-Sailing`) is my personal open-source workshop and a lightweight One Person Organization (OPO) growing at an unhurried pace.
+
+The work unfolds along **two parallel tracks**:
+
+- **Open-Source Tools (GitHub):** Local-first Agent Skills, numerically verifiable scientific visualization workflows, and standalone document review methods. Every repository separates end-to-end verified environments from untested boundaries.
+- **Essays & Independent Thought (Ongoing):** Notes on natural philosophy, clarity in research, and thoughtful human-AI practice. A dedicated personal site is in preparation and will be linked here once published.
+
+---
+
+## Open-Source Projects
+
+| Project | Focus & Core Capabilities | Honest Scope & Verification Status | License |
+| --- | --- | --- | --- |
+| [**`rea-video-free`**](https://github.com/Tao-of-Sailing/rea-video-free) | Local-first Agent Skill (`SKILL.md`) pairing `rea-video`, `ManimCE[typst]` + `mpmath` assertions, and `Hypit` to inspect authorized local reference clips, render verified math animations, and assemble multi-track explainer videos with zero paid video-generation APIs. | End-to-end verified on Apple Silicon macOS (NASA SVS 20367 Public Domain recreation + original Fourier epicycles explainer). Linux and Windows scripts are included and await hardware verification. External binaries and voiceover audio are supplied locally by the user. | MIT |
+| [**`standalone-doc-skill`**](https://github.com/Tao-of-Sailing/standalone-doc-skill) | Pure-Markdown, zero-runtime-dependency Agent Skill (`v0.5.0`) that revises multi-turn AI chat drafts into readable standalone documents: resolves chat codenames, carry-over terms, orphaned symbols, and conversational residue via a Step 0 Hard-Stop Gate, four fidelity redlines, and context-isolated blind review. | Maintainer self-tested on Antigravity, Codex, Skills CLI (`npx skills` v1.9.1), and ChatGPT Web (respecting the 8,000-char instruction cap). Spec-compatible on Claude Code, Cursor, Gemini CLI, and OpenCode (community verification welcome). Emits a Minimal Review Kit when host isolation is unavailable. | MIT |
+
+---
+
+## Conversations & Contributions
+
+All public exchanges happen openly on GitHub:
+
+- **Thoughts, philosophy, and general ideas:** Open a thread in **[GitHub Discussions](https://github.com/Tao-of-Sailing/Tao-of-Sailing/discussions)**.
+- **Bug reports, cross-host verification, and skill improvements:** File an Issue in [**`rea-video-free/issues`**](https://github.com/Tao-of-Sailing/rea-video-free/issues) or [**`standalone-doc-skill/issues`**](https://github.com/Tao-of-Sailing/standalone-doc-skill/issues).
+
+---
+
+<table width="100%">
+  <tr>
+    <td align="left" valign="middle">
+      <a href="https://github.com/Tao-of-Sailing">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/logo/logo-icon-inverse.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/logo/logo-icon.svg" />
+          <img alt="航道 Tao.S" src="./assets/logo/logo-icon.svg" width="26" align="absmiddle" />
+        </picture>
+      </a>
+      &nbsp;<strong>航道 Tao.S</strong> · 顺风轻舵，自然而为。 · <em>Light on the helm, moving with the wind.</em>
+    </td>
+    <td align="right" valign="middle" width="210">
+      <a href="https://github.com/Tao-of-Sailing">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/signature/signature-inverse.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/signature/signature-primary.svg" />
+          <img alt="Tao.S 航道签名" src="./assets/signature/signature-primary.svg" width="184" />
+        </picture>
+      </a>
+    </td>
+  </tr>
+</table>
