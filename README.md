@@ -13,6 +13,7 @@
 <p align="center">
   <a href="https://github.com/Tao-of-Sailing/rea-video-free"><img src="https://img.shields.io/badge/Skill-rea--video--free-5C95A8?style=flat-square&labelColor=1D2F38" alt="rea-video-free" /></a>
   <a href="https://github.com/Tao-of-Sailing/standalone-doc-skill"><img src="https://img.shields.io/badge/Skill-standalone--doc--skill-5C95A8?style=flat-square&labelColor=1D2F38" alt="standalone-doc-skill" /></a>
+  <a href="https://github.com/Tao-of-Sailing/pump-phm-simulator-demo"><img src="https://img.shields.io/badge/Demo-pump--phm--simulator--demo-5C95A8?style=flat-square&labelColor=1D2F38" alt="pump-phm-simulator-demo" /></a>
   <a href="https://github.com/Tao-of-Sailing/Tao-of-Sailing/discussions"><img src="https://img.shields.io/badge/%E8%88%AA%E9%81%93%20Tao.S-Discussions-C88A3B?style=flat-square&labelColor=1D2F38" alt="Discussions" /></a>
 </p>
 
@@ -37,6 +38,7 @@ The work unfolds along **two parallel tracks**:
 | --- | --- | --- | --- |
 | [**`rea-video-free`**](https://github.com/Tao-of-Sailing/rea-video-free) | Local-first Agent Skill (`SKILL.md`) pairing `rea-video`, `ManimCE[typst]` + `mpmath` assertions, and `Hypit` to inspect authorized local reference clips, render verified math animations, and assemble multi-track explainer videos with zero paid video-generation APIs. | End-to-end verified on Apple Silicon macOS (NASA SVS 20367 Public Domain recreation + original Fourier epicycles explainer). Linux and Windows scripts are included and await hardware verification. External binaries and voiceover audio are supplied locally by the user. | MIT |
 | [**`standalone-doc-skill`**](https://github.com/Tao-of-Sailing/standalone-doc-skill) | Pure-Markdown, zero-runtime-dependency Agent Skill (`v0.5.0`) that revises multi-turn AI chat drafts into readable standalone documents: resolves chat codenames, carry-over terms, orphaned symbols, and conversational residue via a Step 0 Hard-Stop Gate, four fidelity redlines, and context-isolated blind review. | Maintainer self-tested on Antigravity, Codex, Skills CLI (`npx skills` v1.9.1), and ChatGPT Web (respecting the 8,000-char instruction cap). Spec-compatible on Claude Code, Cursor, Gemini CLI, and OpenCode (community verification welcome). Emits a Minimal Review Kit when host isolation is unavailable. | MIT |
+| [**`pump-phm-simulator-demo`**](https://github.com/Tao-of-Sailing/pump-phm-simulator-demo) ([Live Demo](https://tao-of-sailing.github.io/pump-phm-simulator-demo/)) | Pure-static WebGL2 interactive 3D teaching simulator (`Three.js r170` bundled locally) for axial piston pump wear, cavitation coupling, and deterministic PHM trends across four synthetic degradation scenarios. Simulation-only; zero build step or external runtime requests. | Verified locally (simulated subpath) and live on GitHub Pages (`1920×1080` desktop & `375×900` mobile across three font sizes, four scenarios, play/pause pressure rule, alarm rewind, 3D controls). Windows `start-windows.bat`, Safari, Firefox, and physical mobile devices await verification. | Apache-2.0 |
 
 ---
 
@@ -45,7 +47,7 @@ The work unfolds along **two parallel tracks**:
 All public exchanges happen openly on GitHub:
 
 - **Thoughts, philosophy, and general ideas:** Open a thread in **[GitHub Discussions](https://github.com/Tao-of-Sailing/Tao-of-Sailing/discussions)**.
-- **Bug reports, cross-host verification, and skill improvements:** File an Issue in [**`rea-video-free/issues`**](https://github.com/Tao-of-Sailing/rea-video-free/issues) or [**`standalone-doc-skill/issues`**](https://github.com/Tao-of-Sailing/standalone-doc-skill/issues).
+- **Bug reports, cross-host verification, and skill improvements:** File an Issue in [**`rea-video-free/issues`**](https://github.com/Tao-of-Sailing/rea-video-free/issues), [**`standalone-doc-skill/issues`**](https://github.com/Tao-of-Sailing/standalone-doc-skill/issues), or [**`pump-phm-simulator-demo/issues`**](https://github.com/Tao-of-Sailing/pump-phm-simulator-demo/issues).
 
 ---
 

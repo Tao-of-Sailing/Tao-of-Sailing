@@ -13,6 +13,7 @@
 <p align="center">
   <a href="https://github.com/Tao-of-Sailing/rea-video-free"><img src="https://img.shields.io/badge/Skill-rea--video--free-5C95A8?style=flat-square&labelColor=1D2F38" alt="rea-video-free" /></a>
   <a href="https://github.com/Tao-of-Sailing/standalone-doc-skill"><img src="https://img.shields.io/badge/Skill-standalone--doc--skill-5C95A8?style=flat-square&labelColor=1D2F38" alt="standalone-doc-skill" /></a>
+  <a href="https://github.com/Tao-of-Sailing/pump-phm-simulator-demo"><img src="https://img.shields.io/badge/Demo-pump--phm--simulator--demo-5C95A8?style=flat-square&labelColor=1D2F38" alt="pump-phm-simulator-demo" /></a>
   <a href="https://github.com/Tao-of-Sailing/Tao-of-Sailing/discussions"><img src="https://img.shields.io/badge/%E8%88%AA%E9%81%93%20Tao.S-Discussions-C88A3B?style=flat-square&labelColor=1D2F38" alt="Discussions" /></a>
 </p>
 
@@ -37,6 +38,7 @@
 | --- | --- | --- | --- |
 | [**`rea-video-free`**](https://github.com/Tao-of-Sailing/rea-video-free) | 纯本地 Agent Skill（`SKILL.md`），整合 `rea-video`、`ManimCE[typst]` + `mpmath` 数值断言与 `Hypit` 多轨装配，在零付费视频生成 API 条件下完成授权参考片段复刻与原创数学/信号科普视频制作。 | 已在 Apple Silicon macOS 完成端到端实测（含 NASA SVS 20367 公有领域复刻与原创傅里叶本轮科普案例）；已提供 Linux 与 Windows 跨平台脚本但尚未实机验证；外部依赖程序与配音音频需用户在本地准备。 | MIT |
 | [**`standalone-doc-skill`**](https://github.com/Tao-of-Sailing/standalone-doc-skill) | 纯 Markdown、零运行依赖的 Agent Skill（`v0.5.0`），把多轮 AI 对话草稿修订为脱离聊天也能读懂、执行的独立文档；内置第 0 步硬停止门禁、四条保真红线、孤儿符号双向核查与上下文隔离盲审流程。 | 维护者已在 Antigravity、Codex、Skills CLI（`npx skills` v1.9.1）与 ChatGPT Web（已实测 8,000 字符指令上限）完成自测；对 Claude Code、Cursor、Gemini CLI、OpenCode 遵循开放规范兼容（欢迎社区实测反馈）；不支持子代理隔离的宿主将诚实输出最小盲审包。 | MIT |
+| [**`pump-phm-simulator-demo`**](https://github.com/Tao-of-Sailing/pump-phm-simulator-demo)（[在线演示](https://tao-of-sailing.github.io/pump-phm-simulator-demo/)） | 纯静态 WebGL2 三维轴向柱塞泵全寿命教学仿真展台（本地内置 `Three.js r170`），呈现四种预设退化工况、实时信号、寿命趋势与按时刻过滤的报警记录。纯仿真模式，无需构建与外网依赖。 | 已在本地子路径模拟与真实 GitHub Pages 线上地址完成实测（`1920×1080` 桌面与 `375×900` 手机三档字号、四工况、播放/暂停压力规则、报警回退与 3D 交互）。Windows `start-windows.bat`、Safari、Firefox 与实体移动端尚未实测。 | Apache-2.0 |
 
 ---
 
@@ -45,7 +47,7 @@
 所有对外交流统一收束在 GitHub 公开空间中：
 
 - **思想探讨、实践交流与开放建议：** 欢迎在本仓库开启 **[GitHub Discussions](https://github.com/Tao-of-Sailing/Tao-of-Sailing/discussions)**。
-- **问题反馈、跨宿主实测记录与 Skill 改进：** 欢迎直接在对应项目提交 Issue——[**`rea-video-free/issues`**](https://github.com/Tao-of-Sailing/rea-video-free/issues) 或 [**`standalone-doc-skill/issues`**](https://github.com/Tao-of-Sailing/standalone-doc-skill/issues)。
+- **问题反馈、跨宿主实测记录与 Skill 改进：** 欢迎直接在对应项目提交 Issue——[**`rea-video-free/issues`**](https://github.com/Tao-of-Sailing/rea-video-free/issues)、[**`standalone-doc-skill/issues`**](https://github.com/Tao-of-Sailing/standalone-doc-skill/issues) 或 [**`pump-phm-simulator-demo/issues`**](https://github.com/Tao-of-Sailing/pump-phm-simulator-demo/issues)。
 
 ---
 
