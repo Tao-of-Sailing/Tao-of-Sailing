@@ -17,6 +17,7 @@
   <a href="https://github.com/Tao-of-Sailing/Sail-Pointer"><img src="https://img.shields.io/badge/macOS-Sail--Pointer-5C95A8?style=flat-square&labelColor=1D2F38" alt="Sail-Pointer" /></a>
   <a href="https://github.com/Tao-of-Sailing/god-coding"><img src="https://img.shields.io/badge/Skill-god--coding-5C95A8?style=flat-square&labelColor=1D2F38" alt="god-coding" /></a>
   <a href="https://github.com/Tao-of-Sailing/file-time-machine"><img src="https://img.shields.io/badge/Desktop-file--time--machine-5C95A8?style=flat-square&labelColor=1D2F38" alt="file-time-machine" /></a>
+  <a href="https://github.com/Tao-of-Sailing/quadblocks"><img src="https://img.shields.io/badge/macOS-quadblocks-5C95A8?style=flat-square&labelColor=1D2F38" alt="quadblocks" /></a>
   <a href="https://github.com/Tao-of-Sailing/Tao-of-Sailing/discussions"><img src="https://img.shields.io/badge/%E8%88%AA%E9%81%93%20Tao.S-Discussions-C88A3B?style=flat-square&labelColor=1D2F38" alt="Discussions" /></a>
 </p>
 
@@ -45,6 +46,7 @@
 | [**`Sail-Pointer`**](https://github.com/Tao-of-Sailing/Sail-Pointer)（[网页预览](https://tao-of-sailing.github.io/Sail-Pointer/)） | 原生 macOS（`13.0+`）Swift/AppKit 鼠标伙伴与演示高亮工具（随指而行，`v2.4.5`），穿透浮层保留系统指针，内置四款角色、15 种修饰键特效组合（荧光笔/激光笔/聚光灯）与 DIY 单图／12 姿势工坊。 | 已在 Apple Silicon macOS 26.6 完成构建、逻辑/资源/AppKit 自检、`x86_64` 交叉编译与浏览器交互复刻页实测；Intel 真机、旧系统与 Windows/Linux 尚未实测或支持；预发布包为 ad-hoc 签名。 | Apache-2.0（品牌标识保留版权） |
 | [**`god-coding`**](https://github.com/Tao-of-Sailing/god-coding) | 纯 Markdown、零依赖 Agent Skill（`SKILL.md`，41 行），派生自伙伴项目 [`snoopy427/bralove-coding`](https://github.com/snoopy427/bralove-coding)：一封以七重品格写给 AI 同行者的信，分立心（大爱·勇气·信赖）、破界（智慧·100× 构想默认不动工）、落底（实践·节制）三层张力，附英文文学译版 [`docs/letter.en.md`](https://github.com/Tao-of-Sailing/god-coding/blob/main/docs/letter.en.md)。 | 仅作协作行为定调信件（零脚本与二进制）；已在 Apple Silicon macOS 26.6 完成 YAML、字符上限（`2,429` 字符，低于 ChatGPT 8,000 字符限制）与链接/资产本地审计；各编码 Agent 与网页端实机触发待验证。 | MIT（品牌标识保留版权） |
 | [**`file-time-machine`**](https://github.com/Tao-of-Sailing/file-time-machine)（[发行包](https://github.com/Tao-of-Sailing/file-time-machine/releases)） | 面向 Codex 与 Antigravity Desktop 的本机项目记忆与书页差异审阅应用（文件时光机 / 英文名 **PageWake**，`v2.3.0-preview.1`），采用共享 Rust 核心、Tauri 桌面窗口与双语界面（首次跟随系统语言），按内容散列在源工程外记录真实净变化。 | 已在 Apple Silicon macOS 本机与 GitHub Actions（`macos-15` + `windows-2025` Rust 核心、34 项面板测试、4 项双语测试、官方 Apache-2.0 与 `--unbranded` 分叉校验、真实双语 WKWebView 截图及双平台单入口归档）完成验证；干净 Windows 图形界面、双正式客户端实机接力与商业签名公证待验证。 | Apache-2.0（独立品牌政策） |
+| [**`quadblocks`**](https://github.com/Tao-of-Sailing/quadblocks)（[发行页](https://github.com/Tao-of-Sailing/quadblocks/releases)） | 原生 Apple Silicon macOS 桌面应用（`Swift + Rust/libkrun + Python`，`v1.0.0` 源码优先）：一台 Mac 四开独立 Android 15 虚拟机，由单个本机禁网 OmniJev 进程结合几何规划分窗操作四局 **BlockDrop**，日常推理零云端 Token。 | 已在 Apple M5（`32 GiB`、macOS 26.6）完成隔离离线编译、单元测试与临时盘四开实测（核实落地 `52` 块 = Jev `25` + 快算 `27`、消行 `14` 行、后续中位响应 `196 ms`、六进程峰值 `16.06 GB`、呈现回调计数 `0`）。`v1.0` 为简体中文界面；空白机重装、`macOS 14` 目标、长稳与公证待验证。 | Apache-2.0（独立品牌政策） |
 
 ---
 
@@ -53,7 +55,7 @@
 所有对外交流统一收束在 GitHub 公开空间中：
 
 - **思想探讨、实践交流与开放建议：** 欢迎在本仓库开启 **[GitHub Discussions](https://github.com/Tao-of-Sailing/Tao-of-Sailing/discussions)**。
-- **问题反馈、跨宿主实测记录与 Skill 改进：** 欢迎直接在对应项目提交 Issue——[**`rea-video-free/issues`**](https://github.com/Tao-of-Sailing/rea-video-free/issues)、[**`standalone-doc-skill/issues`**](https://github.com/Tao-of-Sailing/standalone-doc-skill/issues)、[**`pump-phm-simulator-demo/issues`**](https://github.com/Tao-of-Sailing/pump-phm-simulator-demo/issues)、[**`Sail-Pointer/issues`**](https://github.com/Tao-of-Sailing/Sail-Pointer/issues)、[**`god-coding/issues`**](https://github.com/Tao-of-Sailing/god-coding/issues) 或 [**`file-time-machine/issues`**](https://github.com/Tao-of-Sailing/file-time-machine/issues)。
+- **问题反馈、跨宿主实测记录与 Skill 改进：** 欢迎直接在对应项目提交 Issue——[**`rea-video-free/issues`**](https://github.com/Tao-of-Sailing/rea-video-free/issues)、[**`standalone-doc-skill/issues`**](https://github.com/Tao-of-Sailing/standalone-doc-skill/issues)、[**`pump-phm-simulator-demo/issues`**](https://github.com/Tao-of-Sailing/pump-phm-simulator-demo/issues)、[**`Sail-Pointer/issues`**](https://github.com/Tao-of-Sailing/Sail-Pointer/issues)、[**`god-coding/issues`**](https://github.com/Tao-of-Sailing/god-coding/issues)、[**`file-time-machine/issues`**](https://github.com/Tao-of-Sailing/file-time-machine/issues) 或 [**`quadblocks/issues`**](https://github.com/Tao-of-Sailing/quadblocks/issues)。
 
 ---
 
